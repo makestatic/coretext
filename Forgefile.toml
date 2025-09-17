@@ -1,0 +1,29 @@
+# Dead simple build system that i made for my personal projects
+# Written by @makestatic
+
+[debug]
+lang = "cxx"
+cc = "c++"
+cflags = "-std=c++23 -g -Wall -Wextra -pedantic -Wshadow -Wconversion"
+ldflags = "-lncurses"
+output = "coretext"
+sources = [
+    "source",
+    # "./source/main.cc",
+    # "./source/core.cc",
+    # "./source/editor.cc",
+]
+
+[release]
+lang = "cxx"
+cc = "c++"
+cflags = "-std=c++23 -O3 -s -Wall -Wextra -pedantic -Wshadow -Wconversion" 
+ldflags = "-lncurses"
+output = "coretext"
+sources = [
+    "source",
+    # "./source/main.cc",
+    # "./source/core.cc",
+    # "./source/editor.cc",
+]
+
