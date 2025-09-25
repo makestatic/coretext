@@ -17,9 +17,8 @@
 
 #include "editor.hh"
 
-int
-main(int argc, char** argv)
+int main(int argc, char **argv)
 {
-  Editor editor{ argc, argv };
-  editor.run();
+        Editor editor{ argc, argv };
+        editor.run();
 }
